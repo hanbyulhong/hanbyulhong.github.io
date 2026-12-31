@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hanbyul Hong · Hanyang University</title>
+<meta name="description" content="Hanbyul Hong, integrated M.S./Ph.D. student at Hanyang University.">
+<!--
+  수정 방법
+  1. Google Scholar, CV: 아래에서 해당 줄을 찾아 앞뒤의 주석 기호를 지우면 보입니다.
+     CV는 cv.pdf 라는 이름으로 이 파일과 같은 위치에 올립니다. 사진은 profile.jpg 입니다.
+  2. 소식이나 논문 추가: 해당 목록의 li 한 덩어리를 복사해 맨 위에 붙여 넣습니다.
+-->
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff; --text: #1d2327; --muted: #5b666e; --line: #dfe4e7;
+    --link: #0b5c8a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181b; --text: #e6eaec; --muted: #a0abb2; --line: #2f373c;
+      --link: #7cc3ea;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", "Noto Sans KR", sans-serif;
+  }
+  a { color: var(--link); text-underline-offset: 3px; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+  .topbar { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .topbar .wrap { display: flex; flex-wrap: wrap; gap: 4px 22px; padding-top: 11px; padding-bottom: 11px; }
+  .topbar a { color: var(--text); text-decoration: none; font-size: 15px; }
+  .topbar a:hover { text-decoration: underline; }
+  .topbar .name { font-weight: 650; margin-right: auto; }
+  .intro { display: grid; grid-template-columns: 1fr; gap: 40px; padding-top: 52px; align-items: start; }
+  .intro:has(.photo) { grid-template-columns: 1fr 190px; }
+  .intro img { width: 190px; height: 230px; object-fit: cover; border-radius: 6px; }
+  h1 { font-size: 38px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.015em; }
+  .role { margin: 0; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 6px 20px; padding: 0; margin: 20px 0 0; list-style: none; }
+  section { margin-top: 52px; }
+  h2 { font-size: 22px; margin: 0 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .rows li { display: grid; grid-template-columns: 185px 1fr; gap: 20px; padding: 9px 0; }
+  .rows .when { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .pubs { list-style: none; margin: 0; padding: 0; }
+  .pubs li { padding: 12px 0; }
+  .pubs .title { font-weight: 620; }
+  .pubs .meta { color: var(--muted); }
+  .pubs .desc { margin: 4px 0; }
+  footer { margin: 64px 0 36px; color: var(--muted); font-size: 14px; }
+  @media (max-width: 620px) {
+    .intro, .intro:has(.photo) { grid-template-columns: 1fr; gap: 24px; padding-top: 32px; }
+    .intro .photo { order: -1; }
+    .intro img { width: 140px; height: 170px; }
+    .topbar .name { width: 100%; }
+    .rows li { grid-template-columns: 1fr; gap: 0; }
+    h1 { font-size: 32px; }
+  }
+</style>
+</head>
+<body id="top">
+
+<nav class="topbar" aria-label="Main">
+  <div class="wrap">
+    <a class="name" href="#top">Hanbyul Hong</a>
+    <a href="#news">News</a>
+    <a href="#publications">Publications</a>
+    <a href="#education">Education</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- 소개 -->
+  <div class="intro">
+    <div>
+      <h1>Hanbyul Hong</h1>
+      <p class="role">Integrated M.S./Ph.D. Student in Artificial Intelligence<br>Hanyang University, Seoul, Republic of Korea</p>
+      <p>I am an integrated M.S./Ph.D. student at Hanyang University, advised by <a href="https://dsybaik.notion.site/">Prof. Sungyong Baik</a>. I am interested in understanding what AI models learn and why they behave as they do, and in using that understanding to make them safer and more trustworthy. Currently, I work on the safety of multimodal models and machine unlearning.</p>
+      <p><strong>Research interests:</strong> AI safety, multimodal learning, machine unlearning</p>
+      <ul class="links">
+        <li><a href="mailto:byulb@hanyang.ac.kr">byulb@hanyang.ac.kr</a></li>
+        <!-- <li><a href="GOOGLE_SCHOLAR_URL">Google Scholar</a></li> -->
+        <li><a href="https://github.com/hanbyulhong">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/hanbyul-hong-976511393">LinkedIn</a></li>
+        <!-- <li><a href="cv.pdf">CV</a></li> -->
+      </ul>
+    </div>
+    <div class="photo"><img src="profile.jpg" alt="Portrait of Hanbyul Hong"></div>
+  </div>
+
+  <!-- 소식: 최신순 -->
+  <section id="news">
+    <h2>News</h2>
+    <ul class="rows">
+      <li>
+        <span class="when">2026. 12</span>
+        <span>One paper accepted to ICLR 2027: <a href="https://openreview.net/forum?id=xeKcT9GqDd">Who Constructs the Harmful Event? Event Delegation in Conversational Image Generation</a></span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 논문: 공개된 것만, 최신순 -->
+  <section id="publications">
+    <h2>Publications</h2>
+    <ul class="pubs">
+      <li>
+        <div class="title">Who Constructs the Harmful Event? Event Delegation in Conversational Image Generation</div>
+        <div><strong>Hanbyul Hong</strong>, Seongmin Kim, Jungyong Son, Alexa Koeck, Sungyong Baik</div>
+        <div class="desc">We show that conversational image generators can construct harmful events that the user never specified, and introduce a safeguard that checks each scene description before it is released.</div>
+        <div class="meta">ICLR 2027 · <a href="https://openreview.net/forum?id=xeKcT9GqDd">Paper</a><!-- 코드를 공개하면 추가:  · <a href="주소">Code</a> --></div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 학력 -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="rows">
+      <li>
+        <span class="when">Sep 2025 – Present</span>
+        <span><strong>Integrated M.S./Ph.D.</strong>, Artificial Intelligence<br>Hanyang University · Advisor: Prof. Sungyong Baik</span>
+      </li>
+      <li>
+        <span class="when">Mar 2021 – Aug 2025</span>
+        <span><strong>B.S.</strong>, Cognitive Science<br>Hanyang University</span>
+      </li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Hanbyul Hong</footer>
+</main>
+</body>
+</html>
